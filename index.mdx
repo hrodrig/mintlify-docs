@@ -1,0 +1,140 @@
+---
+title: "pgwd — Postgres Watch Dog"
+description: "Monitor PostgreSQL connection counts and get notified via Slack and Loki when thresholds are exceeded"
+---
+
+<div className="flex flex-col items-center justify-center text-center py-12 px-4">
+  <div className="max-w-4xl">
+    <h1 className="text-5xl font-bold mb-6 bg-gradient-to-r from-[#848c8e] to-[#cfd0d2] bg-clip-text text-transparent">
+      PostgreSQL Connection Monitoring Made Simple
+    </h1>
+    <p className="text-xl text-gray-400 mb-8 max-w-2xl mx-auto">
+      Go CLI that monitors PostgreSQL connection counts (total, active, idle, stale) and sends alerts via Slack and Loki when configured thresholds are exceeded
+    </p>
+  </div>
+</div>
+
+## Get Started
+
+Jump right in and start monitoring your PostgreSQL connections in minutes.
+
+<CardGroup cols={2}>
+  <Card
+    title="Installation"
+    icon="download"
+    href="/installation"
+  >
+    Install pgwd from source, Homebrew, or pre-built binaries
+  </Card>
+  <Card
+    title="Quickstart"
+    icon="rocket"
+    href="/quickstart"
+  >
+    Run your first connection check and set up alerts
+  </Card>
+</CardGroup>
+
+## Key Features
+
+<CardGroup cols={2}>
+  <Card
+    title="Multi-Tier Alerts"
+    icon="bell"
+  >
+    Three-level threshold system (attention/alert/danger) based on percentage of max_connections
+  </Card>
+  <Card
+    title="Kubernetes Native"
+    icon="dharmachakra"
+  >
+    Built-in kubectl port-forward support with automatic password discovery from pod environment
+  </Card>
+  <Card
+    title="Connection Leak Detection"
+    icon="magnifying-glass"
+  >
+    Monitor stale connections that stay open too long to catch connection leaks
+  </Card>
+  <Card
+    title="Flexible Deployment"
+    icon="gears"
+  >
+    Run as one-shot checks, continuous daemon, or scheduled via cron/systemd
+  </Card>
+  <Card
+    title="Dual Notifications"
+    icon="paper-plane"
+  >
+    Send alerts to Slack and/or Loki with customizable labels and formatting
+  </Card>
+  <Card
+    title="Environment First"
+    icon="terminal"
+  >
+    Configure via environment variables or CLI flags with full override support
+  </Card>
+</CardGroup>
+
+## Configuration
+
+Learn how to configure pgwd for your environment.
+
+<CardGroup cols={2}>
+  <Card
+    title="Thresholds"
+    icon="gauge-high"
+    href="/configuration/thresholds"
+  >
+    Set up connection count thresholds and alert levels
+  </Card>
+  <Card
+    title="Notifications"
+    icon="bell"
+    href="/configuration/notifications"
+  >
+    Configure Slack and Loki notification channels
+  </Card>
+  <Card
+    title="Kubernetes"
+    icon="dharmachakra"
+    href="/configuration/kubernetes"
+  >
+    Connect to PostgreSQL running in Kubernetes clusters
+  </Card>
+  <Card
+    title="Environment Variables"
+    icon="code"
+    href="/reference/environment-variables"
+  >
+    Complete reference of all PGWD_* environment variables
+  </Card>
+</CardGroup>
+
+## Deployment Options
+
+Choose the deployment method that fits your infrastructure.
+
+<CardGroup cols={3}>
+  <Card
+    title="Docker"
+    icon="docker"
+    href="/deployment/docker"
+  >
+    Run pgwd in containers with published multi-arch images
+  </Card>
+  <Card
+    title="systemd"
+    icon="server"
+    href="/deployment/systemd"
+  >
+    Deploy as a long-running service or timer-based checks
+  </Card>
+  <Card
+    title="Cron"
+    icon="clock"
+    href="/deployment/cron"
+  >
+    Schedule periodic checks with cron jobs
+  </Card>
+</CardGroup>
